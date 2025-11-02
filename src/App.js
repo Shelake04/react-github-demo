@@ -1,8 +1,12 @@
+import Student from "./Student";
+
 function App() {
   return (
     <div>
-      <h1>Hello, I’m Sakshi 👩‍💻</h1>
-      <p>I just uploaded my first React project on GitHub! 🚀</p>
+      <h1>Welcome to My React App 🌸</h1>
+      <Student />
+      <Student />
+      <Student />
     </div>
   );
 }
