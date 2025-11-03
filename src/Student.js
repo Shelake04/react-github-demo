@@ -1,10 +1,11 @@
-import "./Student.css";
+import './Student.css';
 
-function Student() {
+function Student(props) {
   return (
     <div className="student-card">
-      <h2>👩‍🎓 Student Component</h2>
-      <p>My name is Sakshi, and I am learning React Components!</p>
+      <h2>Student Name: {props.name}</h2>
+      <p>Course: {props.course}</p>
+      <p>Status: {props.status}</p>
     </div>
   );
 }
